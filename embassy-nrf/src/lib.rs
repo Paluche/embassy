@@ -212,6 +212,8 @@ pub mod sqspi;
 pub mod temp;
 pub mod time;
 pub mod timer;
+#[cfg(feature = "_nrf51")]
+pub mod twi;
 #[cfg(not(feature = "_nrf51"))]
 pub mod twim;
 #[cfg(not(feature = "_nrf51"))]

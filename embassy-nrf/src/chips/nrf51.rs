@@ -103,6 +103,9 @@ embassy_hal_internal::peripherals! {
     RADIO,
 }
 
+impl_twi!(TWISPI0, TWI0, TWISPI0);
+impl_twi!(TWISPI1, TWI1, TWISPI1);
+
 impl_timer!(TIMER0, TIMER0, TIMER0);
 impl_timer!(TIMER1, TIMER1, TIMER1);
 impl_timer!(TIMER2, TIMER2, TIMER2);
