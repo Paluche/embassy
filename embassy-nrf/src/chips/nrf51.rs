@@ -103,6 +103,9 @@ embassy_hal_internal::peripherals! {
     RADIO,
 }
 
+impl_spi!(TWISPI0, SPI0, TWISPI0);
+impl_spi!(TWISPI1, SPI1, TWISPI1);
+
 impl_twi!(TWISPI0, TWI0, TWISPI0);
 impl_twi!(TWISPI1, TWI1, TWISPI1);
 

@@ -194,6 +194,8 @@ pub mod crypto;
 pub mod rtc;
 #[cfg(not(any(feature = "_nrf51", feature = "nrf52820", feature = "_nrf5340-net")))]
 pub mod saadc;
+#[cfg(feature = "_nrf51")]
+pub mod spi;
 #[cfg(not(feature = "_nrf51"))]
 pub mod spim;
 #[cfg(not(feature = "_nrf51"))]

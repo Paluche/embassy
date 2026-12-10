@@ -245,7 +245,7 @@ impl OutputDrive {
 /// Drive strength settings for an output pin.
 // These numbers match vals::Drive exactly so hopefully the compiler will unify them.
 #[cfg(not(feature = "_nrf54l"))]
-#[derive(Clone, Copy, Debug, PartialEq)]
+#[derive(Clone, Copy, Debug, PartialEq, Eq)]
 #[cfg_attr(feature = "defmt", derive(defmt::Format))]
 #[repr(u8)]
 pub enum OutputDrive {
