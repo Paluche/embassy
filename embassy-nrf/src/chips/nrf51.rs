@@ -114,6 +114,23 @@ impl_rtc!(RTC0, RTC0, RTC0);
 #[cfg(not(feature = "time-driver-rtc1"))]
 impl_rtc!(RTC1, RTC1, RTC1);
 
+impl_ppi_channel!(PPI_CH0, PPI, 0 => configurable);
+impl_ppi_channel!(PPI_CH1, PPI, 1 => configurable);
+impl_ppi_channel!(PPI_CH2, PPI, 2 => configurable);
+impl_ppi_channel!(PPI_CH3, PPI, 3 => configurable);
+impl_ppi_channel!(PPI_CH4, PPI, 4 => configurable);
+impl_ppi_channel!(PPI_CH5, PPI, 5 => configurable);
+impl_ppi_channel!(PPI_CH6, PPI, 6 => configurable);
+impl_ppi_channel!(PPI_CH7, PPI, 7 => configurable);
+impl_ppi_channel!(PPI_CH8, PPI, 8 => configurable);
+impl_ppi_channel!(PPI_CH9, PPI, 9 => configurable);
+impl_ppi_channel!(PPI_CH10, PPI, 10 => configurable);
+impl_ppi_channel!(PPI_CH11, PPI, 11 => configurable);
+impl_ppi_channel!(PPI_CH12, PPI, 12 => configurable);
+impl_ppi_channel!(PPI_CH13, PPI, 13 => configurable);
+impl_ppi_channel!(PPI_CH14, PPI, 14 => configurable);
+impl_ppi_channel!(PPI_CH15, PPI, 15 => configurable);
+
 impl_ppi_group!(PPI_GROUP0, PPI, 0);
 impl_ppi_group!(PPI_GROUP1, PPI, 1);
 impl_ppi_group!(PPI_GROUP2, PPI, 2);

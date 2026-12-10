@@ -261,7 +261,6 @@ impl ChannelNumber {
     }
 }
 
-#[cfg(not(feature = "_nrf51"))]
 macro_rules! impl_ppi_channel {
     ($type:ident, $inst:ident, $number:expr) => {
         impl crate::ppi::SealedChannel for peripherals::$type {

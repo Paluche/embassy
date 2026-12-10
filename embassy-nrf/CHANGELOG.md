@@ -6,8 +6,10 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.0.0/),
 and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
 <!-- next-header -->
+
 ## Unreleased - ReleaseDate
 
+- added: nRF51: the PPI channels 0 to 15 implement the `ppi::ConfigurableChannel` trait.
 - changed: USB: the `usbhs` driver makes a high-speed device. It needs the `high-speed` feature of embassy-usb; without it `embassy_usb::Builder::new` panics.
 - fixed: clear inherited GPIO wake sources in `init()` so unhandled pins do not block async GPIO PORT interrupts.
 - added: support for nrf54lm20b (`nrf54lm20b-app-s` feature). It shares the nrf54lm20a drivers and additionally has the `AXONS` interrupt.
@@ -141,9 +143,11 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 - changed: add workaround for anomaly 66 on nrf52
 - added: expose PPI events available on SPIS peripheral
 - added: add basic GRTC time driver support for nRF54L
+
 * added: support for nrf54l10 and nrf54l05
 * added: expose uicr write functions
 * added: support for nrf54lm20a
+
 - added: support buffered rram for nrf54
 - changed: removed unused generic from `Saadc::run_timer_sample`
 
@@ -193,7 +197,6 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 - bugfix: fix missing setting input as disconnected.
 - changed: Modify Uarte and BufferedUarte initialization to take pins before interrupts ([#3983](https://github.com/embassy-rs/embassy/pull/3983))
 
-
 ## 0.3.0 - 2025-01-06
 
 Firstly, this release switches embassy-nrf to chiptool-based `nrf-pac`
@@ -205,16 +208,19 @@ embassy-time-driver. From now on, the timer queue is handled by the
 time-driver implementation and `generic-queue` feature is provided by
 the `embassy-time-queue-utils` crate. Newly required dependencies are
 following:
-  - embassy-time-0.4
-  - embassy-time-driver-0.2
-  - embassy-time-queue-utils-0.1
+
+- embassy-time-0.4
+- embassy-time-driver-0.2
+- embassy-time-queue-utils-0.1
 
 Add support for following NRF chips:
-  - nRF54L15 (only gpio and timer support)
+
+- nRF54L15 (only gpio and timer support)
 
 Support for chip-specific features:
-  - RESET operations for nrf5340
-  - POWER operations (system-off and wake-on-field) for nrf52840 and nrf9160
+
+- RESET operations for nrf5340
+- POWER operations (system-off and wake-on-field) for nrf52840 and nrf9160
 
 - nfc:
   - Adds support for NFC Tag emulator driver
