@@ -104,6 +104,8 @@ pub(crate) mod util;
 #[cfg(feature = "_time-driver")]
 mod time_driver;
 
+#[cfg(feature = "_nrf51")]
+pub mod adc;
 #[cfg(not(feature = "_nrf51"))]
 pub mod buffered_uarte;
 #[cfg(feature = "_nrf54l")]

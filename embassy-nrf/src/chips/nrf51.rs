@@ -103,6 +103,15 @@ embassy_hal_internal::peripherals! {
     RADIO,
 }
 
+impl_adc_input!(P0_26, AnalogInput0);
+impl_adc_input!(P0_27, AnalogInput1);
+impl_adc_input!(P0_01, AnalogInput2);
+impl_adc_input!(P0_02, AnalogInput3);
+impl_adc_input!(P0_03, AnalogInput4);
+impl_adc_input!(P0_04, AnalogInput5);
+impl_adc_input!(P0_05, AnalogInput6);
+impl_adc_input!(P0_06, AnalogInput7);
+
 impl_spi!(TWISPI0, SPI0, TWISPI0);
 impl_spi!(TWISPI1, SPI1, TWISPI1);
 
