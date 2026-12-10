@@ -22,8 +22,7 @@ embassy_hal_internal::peripherals! {
     UART0,
 
     // SPI/TWI
-    TWI0,
-    SPI0,
+    TWISPI0,
 
     // ADC
     ADC,
