@@ -23,6 +23,7 @@ embassy_hal_internal::peripherals! {
 
     // SPI/TWI
     TWISPI0,
+    TWISPI1,
 
     // ADC
     ADC,

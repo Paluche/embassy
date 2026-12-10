@@ -9,7 +9,8 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## Unreleased - ReleaseDate
 
-- changed: nRF51: the `TWI0` and `SPI0` singletons, which are the same peripheral, are replaced by `TWISPI0`.
+- added: nRF51: `TWISPI1` peripheral covering the `TWI1` and `SPI1` peripherals which are the same peripheral and cannot be used both at the same time.
+- changed: nRF51: the `TWI0` and `SPI0` peripherals, are actually the same peripheral, they are now replaced by `TWISPI0`.
 - added: nRF51: the PPI channels 0 to 15 implement the `ppi::ConfigurableChannel` trait.
 - changed: USB: the `usbhs` driver makes a high-speed device. It needs the `high-speed` feature of embassy-usb; without it `embassy_usb::Builder::new` panics.
 - fixed: clear inherited GPIO wake sources in `init()` so unhandled pins do not block async GPIO PORT interrupts.
